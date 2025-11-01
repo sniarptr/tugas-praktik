@@ -1,0 +1,76 @@
+import java.util.LinkedList;
+
+public class Tugas1StrukturData {
+
+    public static void main(String[] args) {
+        
+// 1. Buatlah sebuah deklarasi variabel dengan tipe data integer yang bernama ‘StrukturBaris’?
+        int StrukturBaris;
+
+        StrukturBaris = 50;
+
+        System.out.println("Integer StrukturBaris : "+ StrukturBaris);
+
+// 2. Buatlah sebuah deklarasi variabel dengan tipe data string yang bernama ‘KataBaru’ 
+//    yang berisi kata ‘Deklarasi tipe data String’?
+        String KataBaru;
+
+        KataBaru = "Deklarasi tipe data string";
+
+        System.out.println("String kataBaru : "+ KataBaru);
+
+// 3. Buatlah pendeklarasian array satu dimensi dengan nama ‘empatAngka’, tipe data integer, 
+//    yang berisi angka (07, 10, 20, 23)? Pendeklarasian tersebut dengan menggunakan bahasa pemrograman Java.
+        int[] empatAngka = new int[4];
+
+        empatAngka[0] = 07;
+        empatAngka[1] = 10;
+        empatAngka[2] = 20;
+        empatAngka[3] = 23;
+
+        System.out.println("array ke 1 dari index 0 : "+ empatAngka[0]);
+        System.out.println("array ke 2 dari index 1 : "+ empatAngka[1]);
+        System.out.println("array ke 3 dari index 2 : "+ empatAngka[2]);
+        System.out.println("array ke 4 dari index 3 : "+ empatAngka[3]);
+
+// 4. Buatlah pendeklarasian array dua dimensi dengan nama ‘Angka’, tipe data String, 
+//    yang terdiri dari tiga baris dan tiga kolom, isi baris dan kolom berisi angka berikut 
+//    (1, 3, 5, 14, 19, 20, 22, 27, 29) Pendeklarasian tersebut dengan menggunakan bahasa pemrograman Java.
+        String[][] Angka = new String[3][3];
+
+        Angka[0][0] = "1";
+        Angka[0][1] = "3";
+        Angka[0][2] = "5";
+        Angka[1][0] = "14";
+        Angka[1][1] = "19";
+        Angka[1][2] = "20";
+        Angka[2][0] = "22";
+        Angka[2][1] = "27";
+        Angka[2][2] = "29";
+        
+        System.out.println("====================");
+        System.out.println("array ke 1 : "+ Angka[0][0]);
+        System.out.println("array ke 2 : "+ Angka[0][1]);
+        System.out.println("array ke 3 : "+ Angka[0][2]);
+        System.out.println("array ke 4 : "+ Angka[1][0]);
+        System.out.println("array ke 5 : "+ Angka[1][1]);
+        System.out.println("array ke 6 : "+ Angka[1][2]);
+        System.out.println("array ke 7 : "+ Angka[2][0]);
+        System.out.println("array ke 8 : "+ Angka[2][1]);
+        System.out.println("array ke 9 : "+ Angka[2][2]);
+        System.out.println("====================");
+
+// 5. Buatlah deklarasi linked list dengan nama 'listAngka' yang memiliki list (22, 19, 44, 60, 72), Pendeklarasian tersebut dengan menggunakan bahasa pemrograman Java.
+        LinkedList<Integer> listAngka = new LinkedList<>();
+
+        listAngka.add(22);
+        listAngka.add(19);
+        listAngka.add(44);
+        listAngka.add(60);
+        listAngka.add(72);
+
+        System.out.println("nilai semua listAngka : "+ listAngka);
+        System.out.println("nilai listAngka index ke 3 : "+ listAngka.get(3));
+
+    }
+}
